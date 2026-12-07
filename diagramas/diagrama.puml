@@ -1,0 +1,26 @@
+@startuml
+title Sistema de Control de Notas - Casos de uso
+left to right direction
+
+actor "Usuario" as U
+
+rectangle "Sistema de Control de Notas" {
+  usecase "Registrar calificacion" as UC1
+  usecase "Mostrar calificaciones" as UC2
+  usecase "Calcular promedio" as UC3
+  usecase "Salir" as UC4
+  usecase "Validar nota (0 a 100)" as UC5
+  usecase "Guardar en registros.txt" as UC6
+  usecase "Leer registros.txt" as UC7
+}
+
+U --> UC1
+U --> UC2
+U --> UC3
+U --> UC4
+
+UC1 ..> UC5 : <<include>>
+UC1 ..> UC6 : <<include>>
+UC2 ..> UC7 : <<include>>
+UC3 ..> UC7 : <<include>>
+@enduml

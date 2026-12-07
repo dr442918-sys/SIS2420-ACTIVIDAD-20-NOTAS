@@ -1,0 +1,7 @@
+Ramirez David Moises;Algebra;60.0
+Ana;Matematicas;60.0
+Ana;Fisica;80.0
+Luis;Fisica;45.0
+Ana;Matematicas;60.0
+Ana;Fisica;80.0
+Luis;Fisica;45.0
